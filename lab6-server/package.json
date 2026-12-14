@@ -1,0 +1,21 @@
+{
+  "name": "lab6-server",
+  "version": "1.0.0",
+  "description": "ЛР6: Node.js + Koa сервер для сайту-резюме (варіант 23)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "author": "Фірко Андрій",
+  "license": "ISC",
+  "dependencies": {
+    "@koa/bodyparser": "^6.1.0",
+    "@koa/router": "^15.7.1",
+    "koa": "^3.3.0",
+    "koa-static": "^5.0.0"
+  }
+}
